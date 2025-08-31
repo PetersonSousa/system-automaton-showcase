@@ -1,24 +1,27 @@
-import heroBackground from '@/assets/hero-background.jpg';
+import heroBackground from "@/assets/hero-background.jpg";
 
 const Hero = () => {
   const scrollToContact = () => {
-    const element = document.getElementById('contact');
+    const element = document.getElementById("contact");
     if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
+      element.scrollIntoView({ behavior: "smooth" });
     }
   };
 
   const scrollToServices = () => {
-    const element = document.getElementById('services');
+    const element = document.getElementById("services");
     if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
+      element.scrollIntoView({ behavior: "smooth" });
     }
   };
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section
+      id="home"
+      className="relative min-h-screen flex items-center justify-center overflow-hidden"
+    >
       {/* Background Image */}
-      <div 
+      <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
           backgroundImage: `url(${heroBackground})`,
@@ -36,21 +39,19 @@ const Hero = () => {
               Sistemas e Automação
             </span>
           </h1>
-          
+
           <p className="text-xl md:text-2xl mb-12 text-gray-200 max-w-3xl mx-auto">
-            Transformamos suas ideias em soluções tecnológicas robustas. 
-            Desenvolvemos sistemas personalizados e automatizamos processos 
-            para impulsionar seu negócio.
+            Tem uma ideia? Nós a transformamos em resultado. Criamos sistemas
+            sob medida e automatizamos processos para tornar sua operação mais
+            ágil, reduzir custos e gerar valor real. Tecnologia prática, simples
+            e poderosa para você ganhar tempo, escala e vantagem competitiva.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
-            <button 
-              onClick={scrollToContact}
-              className="btn-hero shadow-glow"
-            >
+            <button onClick={scrollToContact} className="btn-hero shadow-glow">
               Solicitar Orçamento
             </button>
-            <button 
+            <button
               onClick={scrollToServices}
               className="btn-secondary bg-white/10 text-white border-white/30 hover:bg-white/20 hover:border-white/50"
             >

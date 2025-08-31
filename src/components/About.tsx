@@ -35,7 +35,7 @@ const About = () => {
           {/* Content */}
           <div>
             <h2 className="section-title text-left mb-6">
-              Sobre a TechSolutions - teste 1234
+              Sobre a WaProTech
             </h2>
             <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
               Somos uma empresa especializada em desenvolvimento de sistemas e automação, 

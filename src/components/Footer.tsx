@@ -21,7 +21,7 @@ const Footer = () => {
           {/* Company Info */}
           <div className="md:col-span-2">
             <div className="text-2xl font-bold text-primary mb-4">
-              TechSolutions
+              WaProTech
             </div>
             <p className="text-gray-300 mb-6 leading-relaxed">
               Especialistas em desenvolvimento de sistemas e automação. 
@@ -36,7 +36,7 @@ const Footer = () => {
               </div>
               <div className="flex items-center space-x-3">
                 <Mail className="w-5 h-5 text-primary" />
-                <span className="text-gray-300">contato@techsolutions.com.br</span>
+                <span className="text-gray-300">contato@WaProTech.com.br</span>
               </div>
               <div className="flex items-center space-x-3">
                 <MapPin className="w-5 h-5 text-primary" />
@@ -102,7 +102,7 @@ const Footer = () => {
         <div className="border-t border-gray-700 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <p className="text-gray-400 text-sm mb-4 md:mb-0">
-              © {currentYear} TechSolutions. Todos os direitos reservados.
+              © {currentYear} WaProTech. Todos os direitos reservados.
             </p>
             <div className="flex space-x-6 text-sm text-gray-400">
               <a href="#" className="hover:text-primary transition-smooth">

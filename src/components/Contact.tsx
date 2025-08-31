@@ -35,8 +35,8 @@ const Contact = () => {
     {
       icon: <Mail className="w-6 h-6 text-primary" />,
       title: "E-mail",
-      content: "contato@techsolutions.com.br",
-      link: "mailto:contato@techsolutions.com.br"
+      content: "contato@WaProTech.com.br",
+      link: "mailto:contato@WaProTech.com.br"
     },
     {
       icon: <MapPin className="w-6 h-6 text-primary" />,
